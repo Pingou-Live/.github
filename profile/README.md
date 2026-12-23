@@ -1,21 +1,34 @@
 <p align="center">
-  <a href="https://pingou.oepifaniodev.workers.dev"><img src="capa.jpg" alt="Pingou: Pix e ferramentas para todo tipo de live" width="820"></a>
+  <a href="https://pingou.oepifaniodev.workers.dev"><img src="capa.jpg" alt="Pingou: Pix e ferramentas para todo tipo de live" width="520"></a><br>
+  <a href="https://pingou.oepifaniodev.workers.dev"><b>Abrir o site do Pingou</b></a>
 </p>
 
-<h1 align="center">Pix e ferramentas para todo tipo de live</h1>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="#pingou-pix"><img src="palco-pix.webp" alt="Mascote do Pingou Pix fazendo live"></a>
+      <h3>Pingou Pix, para qualquer live</h3>
+      Games, conversa, música e o que mais você fizer.<br><br>
+      Alertas com voz, metas, Subthon, roleta, sorteios, loja de pontos e 14 jogos 3D.<br><br>
+      <a href="#pingou-pix"><b>Ver tudo do Pingou Pix</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="#pingou-torcida"><img src="palco-torcida.webp" alt="Mascote goleiro do Pingou Torcida no estádio"></a>
+      <h3>Pingou Torcida, para live de futebol</h3>
+      A torcida joga junto, e a live também recebe Pix.<br><br>
+      Palpite do placar, escalação da torcida, placar, faixa de gol, notas e craque do jogo.<br><br>
+      <a href="#pingou-torcida"><b>Ver tudo do Pingou Torcida</b></a>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  O Pingou junta alertas, metas, enquetes, roleta e jogos 3D em um painel só.<br>
-  O streamer cola um link no OBS e o público participa pelo chat ou pelo celular.
-</p>
-
-<p align="center">
-  <a href="https://pingou.oepifaniodev.workers.dev"><b>Conhecer o Pingou</b></a>
+  Os dois vêm na mesma conta. Veja também os <a href="#jogos-3d-do-chat">14 jogos 3D</a>, a <a href="#página-do-canal">página do canal</a> e os <a href="#planos-e-taxas">planos</a>.
 </p>
 
 > **Protótipo no ar.** O nome ainda é provisório. Funciona com Twitch e Kick, e o YouTube vem em breve. **Hoje o Pix ainda é de teste.** As ferramentas que dependem dele também funcionam só como teste.
 
-São dois Pingous na mesma conta: **Pingou Pix**, para qualquer live, e **Pingou Torcida**, para live de futebol.
+O Pingou junta tudo em um painel só. O streamer cola um link no OBS e o público participa pelo chat ou pelo celular.
 
 ## Pingou Pix
 
