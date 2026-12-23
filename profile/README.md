@@ -6,24 +6,24 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="#pingou-pix"><img src="palco-pix.webp" alt="Mascote do Pingou Pix fazendo live"></a>
+      <a href="#user-content-pingou-pix"><img src="palco-pix.webp" alt="Mascote do Pingou Pix fazendo live"></a>
       <h3>Pingou Pix, para qualquer live</h3>
       Games, conversa, música e o que mais você fizer.<br><br>
       Alertas com voz, metas, Subthon, roleta, sorteios, loja de pontos e 14 jogos 3D.<br><br>
-      <a href="#pingou-pix"><b>Ver tudo do Pingou Pix</b></a>
+      <a href="#user-content-pingou-pix"><b>Ver tudo do Pingou Pix</b></a>
     </td>
     <td width="50%" valign="top">
-      <a href="#pingou-torcida"><img src="palco-torcida.webp" alt="Mascote goleiro do Pingou Torcida no estádio"></a>
+      <a href="#user-content-pingou-torcida"><img src="palco-torcida.webp" alt="Mascote goleiro do Pingou Torcida no estádio"></a>
       <h3>Pingou Torcida, para live de futebol</h3>
       A torcida joga junto, e a live também recebe Pix.<br><br>
       Palpite do placar, escalação da torcida, placar, faixa de gol, notas e craque do jogo.<br><br>
-      <a href="#pingou-torcida"><b>Ver tudo do Pingou Torcida</b></a>
+      <a href="#user-content-pingou-torcida"><b>Ver tudo do Pingou Torcida</b></a>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  Os dois vêm na mesma conta. Veja também os <a href="#jogos-3d-do-chat">14 jogos 3D</a>, a <a href="#página-do-canal">página do canal</a> e os <a href="#planos-e-taxas">planos</a>.
+  Os dois vêm na mesma conta. Veja também os <a href="#user-content-jogos-3d-do-chat">14 jogos 3D</a>, a <a href="#user-content-página-do-canal">página do canal</a> e os <a href="#user-content-planos-e-taxas">planos</a>.
 </p>
 
 > **Protótipo no ar.** O nome ainda é provisório. Funciona com Twitch e Kick, e o YouTube vem em breve. **Hoje o Pix ainda é de teste.** As ferramentas que dependem dele também funcionam só como teste.
