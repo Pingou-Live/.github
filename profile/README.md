@@ -1,32 +1,24 @@
 <p align="center">
-  <a href="https://pingou.oepifaniodev.workers.dev"><img src="capa.jpg" alt="Pingou: Pix e ferramentas para todo tipo de live" width="520"></a><br>
-  <a href="https://pingou.oepifaniodev.workers.dev"><b>Abrir o site do Pingou</b></a>
+  <a href="https://pingou.oepifaniodev.workers.dev"><img src="topo-capa.png" alt="Pingou: Pix e ferramentas para todo tipo de live. Abrir o site" width="816"></a>
 </p>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="#user-content-pingou-pix"><img src="palco-pix.webp" alt="Mascote do Pingou Pix fazendo live"></a>
-      <h3>Pingou Pix, para qualquer live</h3>
-      Games, conversa, música e o que mais você fizer.<br><br>
-      Alertas com voz, metas, Subthon, roleta, sorteios, loja de pontos e 14 jogos 3D.<br><br>
-      <a href="#user-content-pingou-pix"><b>Ver tudo do Pingou Pix</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="#user-content-pingou-torcida"><img src="palco-torcida.webp" alt="Mascote goleiro do Pingou Torcida no estádio"></a>
-      <h3>Pingou Torcida, para live de futebol</h3>
-      A torcida joga junto, e a live também recebe Pix.<br><br>
-      Palpite do placar, escalação da torcida, placar, faixa de gol, notas e craque do jogo.<br><br>
-      <a href="#user-content-pingou-torcida"><b>Ver tudo do Pingou Torcida</b></a>
-    </td>
-  </tr>
-</table>
-
 <p align="center">
-  Os dois vêm na mesma conta. Veja também os <a href="#user-content-jogos-3d-do-chat">14 jogos 3D</a>, a <a href="#user-content-página-do-canal">página do canal</a> e os <a href="#user-content-planos-e-taxas">planos</a>.
+  <a href="#user-content-pingou-pix"><img src="topo-pix.png" alt="Pingou Pix, para qualquer live: alerta com voz, metas, roleta, sorteio e loja de pontos. Ver o Pingou Pix" width="406"></a>
+  <a href="#user-content-pingou-torcida"><img src="topo-torcida.png" alt="Pingou Torcida, para live de futebol: palpite, escalação, placar, gol e notas do jogo. Ver o Pingou Torcida" width="406"></a>
+</p>
+<p align="center">
+  <a href="#user-content-jogos-3d-do-chat"><img src="topo-jogos.png" alt="14 jogos 3D que o chat joga digitando. Ver os jogos" width="816"></a>
+</p>
+<p align="center">
+  <a href="#user-content-página-do-canal"><img src="botao-pagina.png" alt="Página do canal" width="406"></a>
+  <a href="#user-content-planos-e-taxas"><img src="botao-planos.png" alt="Planos e taxas" width="406"></a>
+</p>
+<p align="center">
+  <img src="situacao-chat.png" alt="Twitch e Kick: já funcionam" width="269">
+  <img src="situacao-youtube.png" alt="YouTube: em breve" width="269">
+  <img src="situacao-pix.png" alt="Pix: ainda é de teste" width="269">
 </p>
 
-> **Protótipo no ar.** O nome ainda é provisório. Funciona com Twitch e Kick, e o YouTube vem em breve. **Hoje o Pix ainda é de teste.** As ferramentas que dependem dele também funcionam só como teste.
+<p align="center">Protótipo no ar, com nome provisório. O que depende do Pix funciona só como teste.</p>
 
 O Pingou junta tudo em um painel só. O streamer cola um link no OBS e o público participa pelo chat ou pelo celular.
 
